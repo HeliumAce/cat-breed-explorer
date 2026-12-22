@@ -110,8 +110,8 @@ cat-breed-explorer/
    # Vercel dev typically runs on:
    http://localhost:3000
    
-   # npm run dev typically runs on:
-   http://localhost:5173
+   # npm run dev defaults to port 8080; use the URL Vite prints:
+   http://localhost:8080
    ```
 
 ### 🚀 Production Deployment
